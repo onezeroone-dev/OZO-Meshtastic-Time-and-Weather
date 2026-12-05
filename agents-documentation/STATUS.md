@@ -53,3 +53,4 @@ None.
   device). Development uses Python 3.14 on Windows.
 - Is a pinned lock or constraints file for the deployed service acceptable?
   Today `install.sh` installs whatever versions are newest on PyPI.
+- **Linux lab VM (forthcoming):** the human plans to set up a Hyper-V VM running Linny's recommended distribution, as a place to build, lint and test Linux work, much like the Windows lab VMs. Before relying on it, check with the human whether it's available. (Noted 2026-12-04.)
